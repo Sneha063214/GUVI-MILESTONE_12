@@ -71,7 +71,7 @@ header h1 {
 
 .form-section,
 .transactions-section {
-    background-color: white;
+    background-color: rgb(159, 197, 225);
     padding: 25px;
     border-radius: 8px;
     margin-bottom: 30px;
